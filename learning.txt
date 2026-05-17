@@ -1,0 +1,30 @@
+we need some tools for kernel development
+1. GCC
+2. GDB
+3. make
+4. QEMU (qemu_system_x86_64)
+5. nasm
+
+## use of qemu_system_x86_64 in arch linux hyprland
+qemu-system-x86_64
+
+output: ❯ qemu-system-x86_64
+VNC server running on ::1:5900
+
+now type in terminal ctrl+z
+
+output : { [1]+ Stopped qemu-system-x86_64 }
+
+now type: bg
+
+output : { qemu-system-x86_64 & }
+
+now type: disown
+
+
+## using the vnc viewer :
+
+vncviewer localhost:5900
+
+
+##using this extention in vsCode: x86 and x86_64 Assembly

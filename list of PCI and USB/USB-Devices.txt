@@ -1,6 +1,0 @@
-Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
-Bus 001 Device 003: ID 0461:3f41 Primax Electronics, Ltd HP Wired Desktop 320K Keyboard
-Bus 001 Device 005: ID 0781:5567 SanDisk Corp. Cruzer Blade
-Bus 001 Device 004: ID 0bda:b00c Realtek Semiconductor Corp. Bluetooth Radio
-Bus 001 Device 002: ID 413c:301a Dell Computer Corp. Dell MS116 Optical Mouse
-Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
