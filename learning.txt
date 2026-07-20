@@ -1,6 +1,6 @@
-we need some tools for kernel development
-1. GCC
-2. GDB
+we need some tools for kernel development 
+1. GCC 
+2. GDB 
 3. make
 4. QEMU (qemu_system_x86_64)
 5. nasm
